@@ -1,0 +1,1 @@
+aaa<script>alert(document.domain)</script>
